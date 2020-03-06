@@ -14,5 +14,7 @@ Once you have signed up you will need to verify you email address. You should re
 
 Now that you have your GitHub account set up, you can start making your own repositories, creating issues, contributing to other public issues and building wikis. 
 
+# What's Next?
+
 To continue learning how to use GitHub, make you way over to one of the other pages in this wiki using the table on contents on the right.
 
