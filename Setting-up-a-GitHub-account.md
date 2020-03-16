@@ -4,7 +4,7 @@ STUDENTS: Be sure to check with your teacher before you sign up for a GitHub acc
 
 # Signing Up
 
-Signing up is simple and easy. First, go to [GitHub.com](https://github.com/) then, click the sign up button and follow the prompts. @hopedisastro made a run through of the process that you can view [here](https://www.youtube.com/watch?v=m4w2358wrUU). Make sure to choose the free plan!
+Signing up is simple and easy. First, go to [GitHub.com](https://github.com/) then, click the sign up button and follow the prompts. [hopedisastro](https://github.com/hopedisastro) made a run through of the process that you can view [here](https://www.youtube.com/watch?v=m4w2358wrUU). Make sure to choose the free plan!
 
 # Verifying your Email
 
