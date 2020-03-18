@@ -14,6 +14,6 @@ What is a laboratory notebook and why are they important?
 
 Creating your laboratory notebook
 
-Laboratory notebook template
+[Laboratory notebook template](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide/wiki/Laboratory-notebook-template)
 
 Laboratory notebook example
