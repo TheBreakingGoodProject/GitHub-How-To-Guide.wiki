@@ -1,6 +1,6 @@
 # Getting started
 
-What is GitHub and why are we using it?
+GitHub: What is it and why are we using it?
 
 [Setting up a GitHub account](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide/wiki/Setting-up-a-GitHub-account)
 
