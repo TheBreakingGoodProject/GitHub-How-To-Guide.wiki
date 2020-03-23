@@ -4,9 +4,9 @@
 
 [Setting up a GitHub account](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide/wiki/Setting-up-a-GitHub-account)
 
-# Issues
-
 # Wikis
+
+# Issues
 
 # Laboratory Notebooks
 
