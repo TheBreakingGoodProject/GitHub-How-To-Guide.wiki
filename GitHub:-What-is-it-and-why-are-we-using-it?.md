@@ -8,8 +8,6 @@ Well, when developers are creating a program, they are continuously updating the
 
 # Why are we using it?
 
-While GitHub was originally designed to be used by developers for coding purposes, a number of its features are extremely useful in an open source citizen science project. 
+While GitHub was originally designed to be used by developers for coding purposes, it can be used with a number of other file types. And, a number of the underlying principles of how GitHub works are extremely useful in an open source citizen science project. 
 
-[Open source - all data, methods, notebooks and publications are freely accessible and can be redistributed and modified.
-Citizen Science - Anyone can contribute and GitHub is free.
-data is stored in a single location - better for collaboration]
+Important to a citizen science project, GitHub is easily accessible to members of the general public and allows anyone to contribute, be they a novice scientist, professional or anywhere in-between. Important for a collaborative science project, GitHub is a central location to systematically store all information, experimental methods and data. It is also a central location to share ideas, discuss and plan. Finally, GitHub is at its core open source, meaning that is freely accessible to everyone and anyone 24/7.
