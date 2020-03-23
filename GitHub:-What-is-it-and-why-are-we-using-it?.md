@@ -14,4 +14,4 @@ Important to a citizen science project, GitHub is easily accessible to members o
 
 # What's next?
 
-Time to set up your GitHub account. Navigate to 'Setting up a GiHub account' in the Table of Contents 👉 or click [here](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide/wiki/Setting-up-a-GitHub-account).
+Time to set up your GitHub account. Navigate to 'Setting up a GitHub account' in the Table of Contents 👉 or click [here](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide/wiki/Setting-up-a-GitHub-account).
