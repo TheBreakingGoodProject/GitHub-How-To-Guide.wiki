@@ -6,6 +6,8 @@
 
 # Wikis
 
+[Wikis and how we use them](https://github.com/TheBreakingGoodProject/GitHub-How-To-Guide/wiki/Wikis-and-how-we-use-them)
+
 # Issues
 
 # Laboratory Notebooks
